@@ -27,7 +27,7 @@ JSCI NEXUS PRM is an Android companion to [JSCI NEXUS](https://github.com/thisis
 | [<img src="assets/screenshots/external-activities.png" width="250" alt="Android dashboard showing dyeing deadlines and the quantities sent, received, lost, and still due">](assets/screenshots/external-activities.png) | [<img src="assets/screenshots/yarn-stock.png" width="250" alt="Yarn Stock Entry page showing yarn types, stock balances, and outside knitting controls">](assets/screenshots/yarn-stock.png) | [<img src="assets/screenshots/team-notices.png" width="250" alt="Team notice editor with message priority, active status, and expiry controls">](assets/screenshots/team-notices.png) |
 | Track what went out for dyeing, what came back, and what’s still due. | Record yarn receipts, check stock history, and send yarn to outside knitting. | Draft a notice, set its priority, and schedule when it expires. |
 
-*External Activities uses a fictional buyer name and order references.*
+*External Activities uses a fictional buyer name and order references. Yarn Stock and Team Notices show sample balances and a draft notice.*
 
 ## Using Nexus on Android
 
