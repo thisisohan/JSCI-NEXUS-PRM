@@ -18,7 +18,7 @@ JSCI NEXUS PRM is an Android companion to [JSCI NEXUS](https://github.com/thisis
 | [<img src="assets/screenshots/dashboard-target-status.png" width="250" alt="Target Status cards for knitting, cutting, and sewing with deadlines and progress bars for produced and sent quantities">](assets/screenshots/dashboard-target-status.png) | [<img src="assets/screenshots/fabric-to-piece-conversion.png" width="250" alt="Cutting form showing available fabric, kilograms used, and pieces produced by size">](assets/screenshots/fabric-to-piece-conversion.png) | [<img src="assets/screenshots/report-entry.png" width="250" alt="Sewing production entry form with size targets, quantities produced, stock, and batch notes">](assets/screenshots/report-entry.png) |
 | Compare each department’s production and transfers against its target. | Record how many kilograms of fabric a cutting batch used and how many pieces it produced in each size. | Enter sewing output by size alongside the order target, prior production, and available stock. |
 
-*These three captures use a fictional order and sample quantities rendered with the web app’s own templates and styles. Select an image to view it at full size.*
+*Captured in the Android app with its blue toolbar visible. The workspace uses a fictional order and sample quantities. Select an image to view it at full size.*
 
 ## Yarn stock and team notices
 
