@@ -11,12 +11,21 @@ JSCI NEXUS PRM is an Android companion to [JSCI NEXUS](https://github.com/thisis
 
 *The sign-in and menu captures use test accounts. The role-switch entry in the menu is part of the test workspace.*
 
-## Web app pages on Android
+## Production dashboard and entry forms
 
-| Yarn stock | Production performance | Team notices |
+| Dashboard target status | Fabric-to-piece conversion | Report entry |
 | --- | --- | --- |
-| [<img src="assets/screenshots/yarn-stock.png" width="230" alt="Yarn Stock Entry page showing yarn types, stock balances, and outside knitting controls">](assets/screenshots/yarn-stock.png) | [<img src="assets/screenshots/production-performance.png" width="230" alt="Production Performance report with an order selector, date filters, and line, column, and card views">](assets/screenshots/production-performance.png) | [<img src="assets/screenshots/team-notices.png" width="230" alt="Team notice editor with message priority, active status, and expiry controls">](assets/screenshots/team-notices.png) |
-| Record yarn receipts, check stock history, and send yarn to outside knitting. | Filter production by order and date range, then choose a chart or card view. | Draft a notice, set its priority, and schedule when it expires. |
+| [<img src="assets/screenshots/dashboard-target-status.png" width="250" alt="Target Status cards for knitting, cutting, and sewing with deadlines and progress bars for produced and sent quantities">](assets/screenshots/dashboard-target-status.png) | [<img src="assets/screenshots/fabric-to-piece-conversion.png" width="250" alt="Cutting form showing available fabric, kilograms used, and pieces produced by size">](assets/screenshots/fabric-to-piece-conversion.png) | [<img src="assets/screenshots/report-entry.png" width="250" alt="Sewing production entry form with size targets, quantities produced, stock, and batch notes">](assets/screenshots/report-entry.png) |
+| Compare each department’s production and transfers against its target. | Record how many kilograms of fabric a cutting batch used and how many pieces it produced in each size. | Enter sewing output by size alongside the order target, prior production, and available stock. |
+
+*These three captures use a fictional order and sample quantities rendered with the web app’s own templates and styles. Select an image to view it at full size.*
+
+## Yarn stock and team notices
+
+| Yarn stock | Team notices |
+| --- | --- |
+| [<img src="assets/screenshots/yarn-stock.png" width="230" alt="Yarn Stock Entry page showing yarn types, stock balances, and outside knitting controls">](assets/screenshots/yarn-stock.png) | [<img src="assets/screenshots/team-notices.png" width="230" alt="Team notice editor with message priority, active status, and expiry controls">](assets/screenshots/team-notices.png) |
+| Record yarn receipts, check stock history, and send yarn to outside knitting. | Draft a notice, set its priority, and schedule when it expires. |
 
 ## Using Nexus on Android
 
