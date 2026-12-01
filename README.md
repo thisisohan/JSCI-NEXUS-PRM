@@ -6,10 +6,10 @@ JSCI NEXUS PRM is an Android companion to [JSCI NEXUS](https://github.com/thisis
 
 | Sign in | Workspace menu |
 | --- | --- |
-| [<img src="assets/screenshots/native-sign-in.png" width="240" alt="Native Android sign-in screen with username and password fields, Remember me, and password recovery">](assets/screenshots/native-sign-in.png) | [<img src="assets/screenshots/workspace-menu.png" width="240" alt="Navigation drawer for a test workspace with Dashboard, Orders, and Print or save PDF">](assets/screenshots/workspace-menu.png) |
+| [<img src="assets/screenshots/native-sign-in.png" width="240" alt="Native Android sign-in screen with username and password fields, Remember me, and password recovery">](assets/screenshots/native-sign-in.png) | [<img src="assets/screenshots/workspace-menu.jpg" width="240" alt="JSCI NEXUS navigation drawer showing Dashboard, Orders, production and stock entry, Transactions, and Notice">](assets/screenshots/workspace-menu.jpg) |
 | Sign in with your existing workspace account. | Open the dashboard, orders, or reports from the menu provided by the website. |
 
-*The sign-in and menu captures use test accounts. The role-switch entry in the menu is part of the test workspace.*
+*The sign-in screen shows a test workspace. Account details are blurred in the workspace menu.*
 
 ## Production dashboard and entry forms
 
