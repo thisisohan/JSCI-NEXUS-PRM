@@ -13,26 +13,21 @@ JSCI NEXUS PRM is an Android companion to [JSCI NEXUS](https://github.com/thisis
 
 ## Production dashboard and entry forms
 
-| Dashboard target status | External activities |
-| --- | --- |
-| [<img src="assets/screenshots/dashboard-target-status.jpg" width="250" alt="Android dashboard with Target Status cards for Knitting, Cutting, and Printing, showing production and transfer progress">](assets/screenshots/dashboard-target-status.jpg) | [<img src="assets/screenshots/external-activities.png" width="250" alt="Android dashboard showing dyeing deadlines and the quantities sent, received, lost, and still due">](assets/screenshots/external-activities.png) |
-| Compare each department’s production and transfers against its target. | Track what went out for dyeing, what came back, and what’s still due. |
+| Dashboard target status | Fabric-to-piece conversion | Report entry |
+| --- | --- | --- |
+| [<img src="assets/screenshots/dashboard-target-status.jpg" width="250" alt="Android dashboard with Target Status cards for Knitting, Cutting, and Printing, showing production and transfer progress">](assets/screenshots/dashboard-target-status.jpg) | [<img src="assets/screenshots/fabric-to-piece-conversion.png" width="250" alt="Cutting form showing available fabric, kilograms used, and pieces produced by size">](assets/screenshots/fabric-to-piece-conversion.png) | [<img src="assets/screenshots/report-entry.png" width="250" alt="Sewing production entry form with size targets, quantities produced, stock, and batch notes">](assets/screenshots/report-entry.png) |
+| Compare each department’s production and transfers against its target. | Record how many kilograms of fabric a cutting batch used and how many pieces it produced in each size. | Enter sewing output by size alongside the order target, prior production, and available stock. |
 
-*External Activities uses a fictional buyer name and order references. Select any screenshot to view it at full size.*
+*The entry forms use a fictional order and sample quantities. Select any screenshot to view it at full size.*
 
-| Fabric-to-piece conversion | Report entry |
-| --- | --- |
-| [<img src="assets/screenshots/fabric-to-piece-conversion.png" width="250" alt="Cutting form showing available fabric, kilograms used, and pieces produced by size">](assets/screenshots/fabric-to-piece-conversion.png) | [<img src="assets/screenshots/report-entry.png" width="250" alt="Sewing production entry form with size targets, quantities produced, stock, and batch notes">](assets/screenshots/report-entry.png) |
-| Record how many kilograms of fabric a cutting batch used and how many pieces it produced in each size. | Enter sewing output by size alongside the order target, prior production, and available stock. |
+## External activities, yarn stock, and team notices
 
-*The entry forms use a fictional order and sample quantities.*
+| External activities | Yarn stock | Team notices |
+| --- | --- | --- |
+| [<img src="assets/screenshots/external-activities.png" width="250" alt="Android dashboard showing dyeing deadlines and the quantities sent, received, lost, and still due">](assets/screenshots/external-activities.png) | [<img src="assets/screenshots/yarn-stock.png" width="250" alt="Yarn Stock Entry page showing yarn types, stock balances, and outside knitting controls">](assets/screenshots/yarn-stock.png) | [<img src="assets/screenshots/team-notices.png" width="250" alt="Team notice editor with message priority, active status, and expiry controls">](assets/screenshots/team-notices.png) |
+| Track what went out for dyeing, what came back, and what’s still due. | Record yarn receipts, check stock history, and send yarn to outside knitting. | Draft a notice, set its priority, and schedule when it expires. |
 
-## Yarn stock and team notices
-
-| Yarn stock | Team notices |
-| --- | --- |
-| [<img src="assets/screenshots/yarn-stock.png" width="230" alt="Yarn Stock Entry page showing yarn types, stock balances, and outside knitting controls">](assets/screenshots/yarn-stock.png) | [<img src="assets/screenshots/team-notices.png" width="230" alt="Team notice editor with message priority, active status, and expiry controls">](assets/screenshots/team-notices.png) |
-| Record yarn receipts, check stock history, and send yarn to outside knitting. | Draft a notice, set its priority, and schedule when it expires. |
+*External Activities uses a fictional buyer name and order references.*
 
 ## Using Nexus on Android
 
