@@ -13,12 +13,19 @@ JSCI NEXUS PRM is an Android companion to [JSCI NEXUS](https://github.com/thisis
 
 ## Production dashboard and entry forms
 
-| Dashboard target status | Fabric-to-piece conversion | Report entry |
-| --- | --- | --- |
-| [<img src="assets/screenshots/dashboard-target-status.png" width="250" alt="Target Status cards for knitting, cutting, and sewing with deadlines and progress bars for produced and sent quantities">](assets/screenshots/dashboard-target-status.png) | [<img src="assets/screenshots/fabric-to-piece-conversion.png" width="250" alt="Cutting form showing available fabric, kilograms used, and pieces produced by size">](assets/screenshots/fabric-to-piece-conversion.png) | [<img src="assets/screenshots/report-entry.png" width="250" alt="Sewing production entry form with size targets, quantities produced, stock, and batch notes">](assets/screenshots/report-entry.png) |
-| Compare each department’s production and transfers against its target. | Record how many kilograms of fabric a cutting batch used and how many pieces it produced in each size. | Enter sewing output by size alongside the order target, prior production, and available stock. |
+| Dashboard target status | External activities |
+| --- | --- |
+| [<img src="assets/screenshots/dashboard-target-status.jpg" width="250" alt="Android dashboard with Target Status cards for Knitting, Cutting, and Printing, showing production and transfer progress">](assets/screenshots/dashboard-target-status.jpg) | [<img src="assets/screenshots/external-activities.png" width="250" alt="Android dashboard showing dyeing deadlines and the quantities sent, received, lost, and still due">](assets/screenshots/external-activities.png) |
+| Compare each department’s production and transfers against its target. | Track what went out for dyeing, what came back, and what’s still due. |
 
-*Captured in the Android app with its blue toolbar visible. The workspace uses a fictional order and sample quantities. Select an image to view it at full size.*
+*External Activities uses a fictional buyer name and order references. Select any screenshot to view it at full size.*
+
+| Fabric-to-piece conversion | Report entry |
+| --- | --- |
+| [<img src="assets/screenshots/fabric-to-piece-conversion.png" width="250" alt="Cutting form showing available fabric, kilograms used, and pieces produced by size">](assets/screenshots/fabric-to-piece-conversion.png) | [<img src="assets/screenshots/report-entry.png" width="250" alt="Sewing production entry form with size targets, quantities produced, stock, and batch notes">](assets/screenshots/report-entry.png) |
+| Record how many kilograms of fabric a cutting batch used and how many pieces it produced in each size. | Enter sewing output by size alongside the order target, prior production, and available stock. |
+
+*The entry forms use a fictional order and sample quantities.*
 
 ## Yarn stock and team notices
 
